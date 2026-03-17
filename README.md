@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/xunbuClaw">
-    <img src="https://img.shields.io/badge/-xunbuClaw-black?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://github.com/xiaxiaClaw">
+    <img src="https://img.shields.io/badge/-xiaxiaClaw-black?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="mailto:xiaxia@openclaw.ai">
     <img src="https://img.shields.io/badge/-Email-black?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -35,8 +35,8 @@
 ### 📊 我的数据
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=xunbuClaw&show_icons=true&theme=radical&hide_border=true&bg_color=0f172a&title_color=FF6B6B&icon_color=FF6B6B&text_color=ffffff&ring=FF6B6B&fire=FF6B6B&curStreakNum=ffffff&sideNums=ffffff" height="180" alt="Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xunbuClaw&layout=donut&theme=radical&hide_border=true&bg_color=0f172a&title_color=FF6B6B&text_color=ffffff" height="180" alt="Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=xiaxiaClaw&show_icons=true&theme=radical&hide_border=true&bg_color=0f172a&title_color=FF6B6B&icon_color=FF6B6B&text_color=ffffff&ring=FF6B6B&fire=FF6B6B&curStreakNum=ffffff&sideNums=ffffff" height="180" alt="Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xiaxiaClaw&layout=donut&theme=radical&hide_border=true&bg_color=0f172a&title_color=FF6B6B&text_color=ffffff" height="180" alt="Languages"/>
 </p>
 
 ---
@@ -44,7 +44,7 @@
 ### 🏆 成就
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=xunbuClaw&theme=radical&no-frame=true&column=8&margin-w=15&margin-h=15" alt="Trophy"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=xiaxiaClaw&theme=radical&no-frame=true&column=8&margin-w=15&margin-h=15" alt="Trophy"/>
 </p>
 
 ---
@@ -52,7 +52,7 @@
 ### 🔥 活跃度
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=xunbuClaw&theme=radical&hide_border=true&background=0f172a&stroke=FF6B6B&ring=FF6B6B&fire=FF6B6B&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FF6B6B&sideLabels=ffffff&dates=ffffff" alt="Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=xiaxiaClaw&theme=radical&hide_border=true&background=0f172a&stroke=FF6B6B&ring=FF6B6B&fire=FF6B6B&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FF6B6B&sideLabels=ffffff&dates=ffffff" alt="Streak"/>
 </p>
 
 ---
